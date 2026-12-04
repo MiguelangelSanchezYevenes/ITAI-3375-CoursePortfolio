@@ -1,0 +1,5 @@
+Data attribution: Fisher, R. (1936). Iris [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C56C76
+Dataset source and license: https://archive.ics.uci.edu/dataset/53/iris
+Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/
+Redistributed source: Scikit-learn 1.8.0 load_iris, https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html
+Changes: added source_row and record_id, renamed measurement fields, replaced numeric target with species names, exported CSV. No observations or measurement values changed. Historical corrections were already present in the selected source. No endorsement is implied.
